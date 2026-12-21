@@ -53,3 +53,7 @@ Também dá para pedir em português: "me ensina a usar o Claude Code".
 - Palestra do Boris, da Anthropic, vista [nesta publicação no X](https://x.com/akhilesh9235/status/2134676901214257174)
 
 Projeto independente, sem vínculo com a Anthropic. O texto é próprio e não inclui a transcrição da palestra.
+
+## Licença
+
+[MIT](LICENSE): pode usar, alterar e redistribuir, mantendo o crédito.
